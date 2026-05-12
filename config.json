@@ -1,0 +1,9 @@
+{
+  "supportRoleName": "Suporte",
+  "ticketCategoryName": "Tickets",
+  "logChannelName": "logs",
+  "prices": {
+    "single": 1.60,
+    "bulk": 1.50
+  }
+}
